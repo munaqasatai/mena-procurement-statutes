@@ -22,7 +22,7 @@ Published by **[MunaqasatAI](https://munaqasatai.com)** (Amman, Jordan).
 
 ## Verification Taxonomy & Provenance Hygiene
 
-Every jurisdiction object shares uniform top-level keys (`currency`, `primary_law.base_law_year`, `primary_law.latest_amendment_effective_date`, `primary_law.key_rules`, `tax_bonds`, `privacy_law`, `common_misconceptions`, `primary_sources`, `secondary_references`), while nested `tax_bonds`, `privacy_law`, and FX-regime fields (`usd_peg` vs. `reference_usd_rate` for KWD basket) reflect jurisdiction-specific mechanics. Note: certain MENA government gazette portals apply WAF/geo-filtering or require client-side SPA rendering when accessed from non-MENA cloud IPs.
+Every jurisdiction object shares uniform top-level keys (`country`, `currency`, `primary_portal`, `primary_law`, `tax_bonds`, `privacy_law`, `common_misconceptions`, `primary_sources`, `secondary_references`), with `classification_ceilings` included on `JO` only (Jordan-specific GTD Annex 2 limits), and `primary_law` sharing `base_law_year`, `latest_amendment_effective_date`, and `key_rules`. Nested `tax_bonds`, `privacy_law`, and FX-regime fields (`usd_peg` vs. `reference_usd_rate` for KWD basket) reflect jurisdiction-specific mechanics. Note: certain MENA government gazette portals apply WAF/geo-filtering or require client-side SPA rendering when accessed from non-MENA cloud IPs.
 
 - `gazette_primary`: Verified directly against an official government gazette, official portal PDF, or statutory regulation linked in `primary_sources`.
 - `secondary_corroborated`: Corroborated across multiple independent legal/regulatory publications or entity guides (linked in `secondary_references`) where a direct Official Gazette PDF permalink is not publicly indexable or is geo-restricted.
@@ -34,8 +34,8 @@ Every jurisdiction object shares uniform top-level keys (`currency`, `primary_la
 
 ## Reproducibility & Data Integrity
 
-- **Jordan GTD Annex 2 Reconciliation:** `JO.classification_ceilings.grades_jod` encodes the exact sector-specific single-project and concurrent portfolio ceilings across Buildings, Roads, Water & Sewage, Electromechanical, and Maintenance (Grades 1 to 6, incorporating the May 27, 2023 MPWH Ministerial Decision under Art. 32(B)), reconciled 1:1 with MunaqasatAI's deterministic compliance engine (`core.py`, `rag_engine.py`, and `legal_engine.py`).
-- **Source Link Audit (2026-12-19):** Automated HTTP checks audited all 37 URLs across `primary_sources` and `secondary_references` (32 returned HTTP 200 directly from non-MENA cloud egress; 3 returned WAF HTTP 403 and 2 timed out due to regional geo-filtering, including `mof.gov.kw/MofBudget/PDF/T2027_2026.pdf` noted above). All files are UTF-8 encoded, machine-parseable, and audited for zero Unicode em dashes.
+- **Jordan GTD Annex 2 Reconciliation:** `JO.classification_ceilings.grades_jod` encodes the exact sector-specific single-project and concurrent portfolio ceilings across Buildings, Roads, Water & Sewage, Electromechanical, and Maintenance (Grades 1 to 6, incorporating the May 27, 2023 MPWH Ministerial Decision under Art. 32(B)), internally cross-checked against production calculation tables.
+- **Source Link Audit (2026-12-19):** Automated HTTP `GET` checks audited all 38 URLs across `primary_sources` and `secondary_references` (29 returned HTTP 200 directly from non-MENA cloud egress, including `almeezan.qa/legislations/ministerial-decision/2026/9/general` which returns 200 on `GET` and 500 on `HEAD`; 6 returned WAF HTTP 403 and 3 timed out due to regional geo-filtering, including `mof.gov.kw/MofBudget/PDF/T2027_2026.pdf` noted above). All files are UTF-8 encoded, machine-parseable, and audited for zero Unicode em dashes.
 
 ## Included Files
 

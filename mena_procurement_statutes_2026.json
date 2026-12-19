@@ -62,11 +62,11 @@
         "notes": "Single-project and concurrent portfolio ceilings in JOD. Grade 1 requires registered capital of 400,000 to 750,000 JOD depending on specialty. Grade 6 covers standalone General Works only.",
         "grades_jod": {
           "Grade 1": {
-            "buildings": { "single_project": "Unlimited", "portfolio": "Unlimited" },
-            "roads": { "single_project": "Unlimited", "portfolio": "Unlimited" },
-            "water_and_sewage": { "single_project": "Unlimited", "portfolio": "Unlimited" },
-            "electromechanical": { "single_project": "Unlimited", "portfolio": "Unlimited" },
-            "maintenance": { "single_project": "Unlimited", "portfolio": "Unlimited" }
+            "buildings": { "single_project": null, "portfolio": null, "unlimited": true },
+            "roads": { "single_project": null, "portfolio": null, "unlimited": true },
+            "water_and_sewage": { "single_project": null, "portfolio": null, "unlimited": true },
+            "electromechanical": { "single_project": null, "portfolio": null, "unlimited": true },
+            "maintenance": { "single_project": null, "portfolio": null, "unlimited": true }
           },
           "Grade 2": {
             "buildings": { "single_project": 7000000, "portfolio": 14000000 },
@@ -86,14 +86,14 @@
             "buildings": { "single_project": 1000000, "portfolio": 2000000 },
             "roads": { "single_project": 750000, "portfolio": 1500000 },
             "water_and_sewage": { "single_project": 750000, "portfolio": 1500000 },
-            "electromechanical_electrical_or_mechanical": { "single_project": 200000, "portfolio": 500000 },
+            "electromechanical": { "single_project": 200000, "portfolio": 500000, "scope_note": "electrical or mechanical" },
             "maintenance": { "single_project": 150000, "portfolio": 400000 }
           },
           "Grade 5": {
             "buildings": { "single_project": 250000, "portfolio": 500000 },
             "roads": { "single_project": 250000, "portfolio": 500000 },
             "water_and_sewage": { "single_project": 250000, "portfolio": 500000 },
-            "electromechanical_electrical_or_mechanical": { "single_project": 50000, "portfolio": 100000 },
+            "electromechanical": { "single_project": 50000, "portfolio": 100000, "scope_note": "electrical or mechanical" },
             "maintenance": { "single_project": 100000, "portfolio": 200000, "amendment_note": "MPWH Ministerial Decision of May 27, 2023 under Art. 32(B)" }
           },
           "Grade 6": {
@@ -412,7 +412,8 @@
         "https://officialgazette.gov.qa/legislations/74509f8f-2154-4e2a-8033-3b85d80d66ff",
         "https://officialgazette.gov.qa/legislations/f6bfa17b-9d1d-47fc-97b3-873859357599",
         "https://officialgazette.gov.qa/legislations/cd8a891f-7c39-49ce-b2f3-885587b1893d",
-        "https://www.almeezan.qa/PrintArticle_section.aspx?LawTreeSectionID=18916&language=ar&lawId=8102"
+        "https://www.almeezan.qa/PrintArticle_section.aspx?LawTreeSectionID=18916&language=ar&lawId=8102",
+        "https://almeezan.qa/legislations/ministerial-decision/2026/9/general"
       ],
       "secondary_references": [
         "https://hamad.qa/EN/Quick%20Links/HMC%20Vendors/Documents/Terms-and-Conditions.pdf",
