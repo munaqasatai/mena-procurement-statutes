@@ -1,0 +1,512 @@
+{
+  "schema_version": "1.0.0",
+  "release_tag": "v1.0.0",
+  "as_of_date": "2026-12-19",
+  "last_verified_utc": "2026-12-19T15:45:00Z",
+  "publisher": "MunaqasatAI (Amman, Jordan)",
+  "url": "https://munaqasatai.com",
+  "license": "CC-BY-4.0",
+  "disclaimer": "Informational public procurement compliance reference compiled for independent verification against Official Gazettes. Not legal, tax, or customs brokerage advice.",
+  "no_warranty": "Provided 'AS IS' without warranty of any kind, express or implied, consistent with CC BY 4.0 Section 5. Users must verify all statutory thresholds, deadlines, and tax treatments against the operative Official Gazette text and the specific tender's Instructions to Bidders (ITB).",
+  "point_in_time_warning": "Snapshot as of 2026-12-19. Kuwait Decree-Law No. 94 of 2026 enters into force on 2026-12-27 (post-snapshot); Bahrain Decree No. 37/2002 Executive Regulations remain pending amendment for Law No. 30 of 2026; Kuwait's Dec 1, 2026 State Audit Bureau prior-audit draft remains pending gazette publication.",
+  "jurisdictions": {
+    "JO": {
+      "country": "Hashemite Kingdom of Jordan",
+      "currency": {
+        "code": "JOD",
+        "decimals": 3,
+        "fx_regime": "Pegged to USD (Central Bank of Jordan)",
+        "usd_peg": 0.709
+      },
+      "primary_portal": "JONEPS (joneps.gov.jo) + 34 independent government, municipal, utility, mining & university portals",
+      "primary_law": {
+        "name": "Government Procurement By-Law No. 8 of 2022 (as amended by By-Law No. 15 of 2022, Official Gazette Issue 5774, p. 1763, March 1, 2022)",
+        "base_law_year": 2022,
+        "latest_amendment_effective_date": "2022-03-01",
+        "verification_tier": "secondary_corroborated",
+        "key_rules": {
+          "clarifications": {
+            "rule": "Article 7(B)-(C) (pre-bid clarifications)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "bid_bond": {
+            "rule": "Article 29 (1% to 3% unconditional CBJ-licensed bank guarantee or certified check; typically 90d validity, 180d ADC Aqaba)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "performance_bond": {
+            "rule": "10% of contract value upon award",
+            "verification_tier": "secondary_corroborated"
+          },
+          "free_rebid_copy": {
+            "rule": "Article 38(C) (prior booklet buyers receive re-issued -02/-03 booklet free of charge if specifications are unchanged)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "two_envelope_price_leak": {
+            "rule": "SBD 30.1.9 (strict technical/financial envelope separation; any pricing figure in technical files causes automatic disqualification)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "objection_standstill": {
+            "rule": "Article 53 (5-working-day Complaints Review Committee objection window)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "joint_ventures_and_subcontracting": {
+            "rule": "Article 59 (joint ventures / consortia) & Article 92 (subcontracting)",
+            "verification_tier": "secondary_corroborated"
+          }
+        }
+      },
+      "classification_ceilings": {
+        "source": "2020 GTD Contractor Classification Instructions (Arts. 4, 6 & Annex 2) + MPWH Ministerial Decision of May 27, 2023 (Art. 32(B) Maintenance Amendment)",
+        "verification_tier": "secondary_corroborated",
+        "currency": "JOD",
+        "notes": "Single-project and concurrent portfolio ceilings in JOD. Grade 1 requires registered capital of 400,000 to 750,000 JOD depending on specialty. Grade 6 covers standalone General Works only.",
+        "grades_jod": {
+          "Grade 1": {
+            "buildings": { "single_project": "Unlimited", "portfolio": "Unlimited" },
+            "roads": { "single_project": "Unlimited", "portfolio": "Unlimited" },
+            "water_and_sewage": { "single_project": "Unlimited", "portfolio": "Unlimited" },
+            "electromechanical": { "single_project": "Unlimited", "portfolio": "Unlimited" },
+            "maintenance": { "single_project": "Unlimited", "portfolio": "Unlimited" }
+          },
+          "Grade 2": {
+            "buildings": { "single_project": 7000000, "portfolio": 14000000 },
+            "roads": { "single_project": 5000000, "portfolio": 10000000 },
+            "water_and_sewage": { "single_project": 5000000, "portfolio": 10000000 },
+            "electromechanical": { "single_project": 2000000, "portfolio": 3000000 },
+            "maintenance": { "single_project": 600000, "portfolio": 1000000 }
+          },
+          "Grade 3": {
+            "buildings": { "single_project": 3000000, "portfolio": 6000000 },
+            "roads": { "single_project": 2000000, "portfolio": 4000000 },
+            "water_and_sewage": { "single_project": 2000000, "portfolio": 4000000 },
+            "electromechanical": { "single_project": 500000, "portfolio": 1000000 },
+            "maintenance": { "single_project": 300000, "portfolio": 650000 }
+          },
+          "Grade 4": {
+            "buildings": { "single_project": 1000000, "portfolio": 2000000 },
+            "roads": { "single_project": 750000, "portfolio": 1500000 },
+            "water_and_sewage": { "single_project": 750000, "portfolio": 1500000 },
+            "electromechanical_electrical_or_mechanical": { "single_project": 200000, "portfolio": 500000 },
+            "maintenance": { "single_project": 150000, "portfolio": 400000 }
+          },
+          "Grade 5": {
+            "buildings": { "single_project": 250000, "portfolio": 500000 },
+            "roads": { "single_project": 250000, "portfolio": 500000 },
+            "water_and_sewage": { "single_project": 250000, "portfolio": 500000 },
+            "electromechanical_electrical_or_mechanical": { "single_project": 50000, "portfolio": 100000 },
+            "maintenance": { "single_project": 100000, "portfolio": 200000, "amendment_note": "MPWH Ministerial Decision of May 27, 2023 under Art. 32(B)" }
+          },
+          "Grade 6": {
+            "general_works_standalone": { "single_project": 100000, "portfolio": 250000 }
+          }
+        }
+      },
+      "tax_bonds": {
+        "gst_rate_pct": 16.0,
+        "gst_formula": "Compounds on (CIF + Customs Duty + Special Tax + applicable statutory fees; verify Code 301 inclusion per live ASYCUDA World Bayan)",
+        "code_301_service_allowance": {
+          "rule": "0.2% of CIF (floor 50 JOD, cap 500 JOD); remains applicable on commercial declarations unless separately exempted",
+          "verification_tier": "gazette_primary"
+        },
+        "exempt_import_additional_fees": {
+          "rule": "Verify applicability of Code 065 (1% customs service allowance on exempt goods / 5% non-exempt), Code 016 (JSMO 23.2 JOD > 1,000 JOD / 11.6 JOD < 1,000 JOD), Code 111 (0.3% freight stamp), and 10 JOD Bayan declaration stamp per live ASYCUDA Bayan",
+          "verification_tier": "gazette_primary"
+        },
+        "contract_stamp_duty": {
+          "rule": "0.6% for ministries, public institutions, municipalities & public shareholding companies; 0.3% for private contracts (minimum 1.000 JOD floor; verify eStamp rounding rules)",
+          "verification_tier": "gazette_primary"
+        },
+        "customs_law": {
+          "name": "Customs Law No. 20 of 1998 as amended by Law No. 7 of 2025",
+          "verification_tier": "secondary_corroborated"
+        },
+        "solar_exemptions_2024": {
+          "by_law": "By-Law No. 58 of 2024 (Official Gazette Issue 5948, August 19, 2024) as amended by By-Law No. 110 of 2024 (Official Gazette Issue 5971)",
+          "effective_date": "2024-08-19",
+          "verification_tier": "secondary_corroborated",
+          "treatment": "0% Customs Duty AND 0% GST (zero-rated) on qualifying renewable energy systems subject to MEMR/Customs approved exemption lists; verify Code 301 (50-500 JOD), Code 065 (1% exempt customs service fee), Code 016 (JSMO 23.2 JOD > 1,000 JOD), and 10 JOD Bayan stamp per live ASYCUDA Bayan",
+          "reference_hs_codes": [
+            "8541.43.00 (PV modules)",
+            "8504.40.90 (inverters)",
+            "8419.12.00 (solar water heaters)",
+            "7306.90.00 (mounting structures)"
+          ]
+        },
+        "turkey_fta_status": "Revoked (November 2018)",
+        "postal_rule_feb_2026_b2c_scope": {
+          "rule": "Personal/non-commercial postal & courier consignments <= 200 JOD CIF: 0% customs duty + 16% GST (minimum 5.000 JOD floor; break-even 31.250 JOD; commercial quantities trigger full HS tariffs)",
+          "effective_date": "2026-02-01",
+          "verification_tier": "secondary_corroborated"
+        },
+        "e_invoicing": {
+          "rule": "ISTD JoFotara mandatory",
+          "effective_date": "2025-04-01",
+          "verification_tier": "secondary_corroborated"
+        }
+      },
+      "privacy_law": {
+        "name": "Personal Data Protection Law No. 24 of 2023 (Official Gazette Issue 5881, p. 4338, Sept 17, 2023) & 2025 Implementing Regulations (By-Law No. 68 of 2025)",
+        "effective_date": "2024-03-17",
+        "compliance_grace_expiry": "2025-03-17",
+        "verification_tier": "secondary_corroborated",
+        "regulator": "Personal Data Protection Unit (PDPU) within MoDEE (Article 18)",
+        "breach_sla": "Article 20(A)(1)-(2) (24 hours to affected individuals / 72 hours to PDPU, for breaches capable of causing serious harm)",
+        "erasure_article": "Article 4(B)(5) (right to erasure or anonymization)",
+        "dsr_sla": "15 working days (By-Law No. 68 of 2025)",
+        "governance_articles": "Articles 16-17 (Personal Data Protection Council) & Article 18 (PDPU within MoDEE)"
+      },
+      "common_misconceptions": [
+        "Legacy 'Article 37' for two-envelope price leaks and 'Article 8' for clarifications are retired; cite SBD 30.1.9 and Article 7(B)-(C).",
+        "Article 92 of By-Law No. 8 of 2022 governs Subcontracting, not Joint Ventures (Article 59).",
+        "Do not swap PDPL Law 24/2023 Article 20 (breach notification) with Articles 16-17 (Council), Article 18 (PDPU), or Article 4(B)(5) (erasure)."
+      ],
+      "primary_sources": [
+        "https://business.sanad.gov.jo/ar/pages/PDP_GUIDE_PUBLIC_ENTITIES",
+        "https://tradeportal.customs.gov.jo/procedure/969?l=en",
+        "https://tradeportal.customs.gov.jo/media/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D8%B3%D9%88%D9%85%20%D8%B7%D9%88%D8%A7%D8%A8%D8%B9%20%D8%A7%D9%84%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA.PDF",
+        "https://estamp.mof.gov.jo/ClientDashboard"
+      ],
+      "secondary_references": [
+        "https://lob.gov.jo/",
+        "https://petra.gov.jo/ar/url/WZHSPoo2bH",
+        "https://www.adaleh.info/Art.aspx?Typ=2&Id=1367",
+        "https://abdullahfirm.com/legislation/jordan-personal-data-protection-law-no-24-of-2023/ar/",
+        "https://research.hktdc.com/en/article/MjI2MjIxNDE2OA"
+      ]
+    },
+    "BH": {
+      "country": "Kingdom of Bahrain",
+      "currency": {
+        "code": "BHD",
+        "decimals": 3,
+        "fx_regime": "Pegged to USD (Central Bank of Bahrain)",
+        "usd_peg": 0.376
+      },
+      "primary_portal": "Bahrain Tender Board (tenderboard.gov.bh), eTendering & EWA",
+      "primary_law": {
+        "name": "Legislative Decree-Law No. 36 of 2002 as amended by Law No. 30 of 2026 (Official Gazette Issue 3889, June 18, 2026; Decree No. 37/2002 Executive Regulations pending amendment)",
+        "base_law_year": 2002,
+        "latest_amendment_effective_date": "2026-06-19",
+        "verification_tier": "secondary_corroborated",
+        "key_rules": {
+          "entity_self_tender_ceiling": {
+            "rule": "Article 11-bis (BHD 50,000 standard ministries / BHD 100,000 wholly state-owned enterprises)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "negotiation_band": {
+            "rule": "Article 34-bis (Tender Board-approved negotiation for sole bidder, lowest above estimate, or top-evaluated + offers within 5%)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "reconsideration": {
+            "rule": "Articles 56-57 (10 calendar days local / 20 calendar days foreign per BTB PA Guide V3)",
+            "verification_tier": "gazette_primary"
+          },
+          "submission_cutoff": {
+            "rule": "BTB PA Guide V3 (1:30 PM Bahrain time strict cutoff for physical original bond delivery)",
+            "verification_tier": "gazette_primary"
+          }
+        }
+      },
+      "tax_bonds": {
+        "initial_bond": "Fixed lump-sum BHD amount (submitting percentage-based guarantee triggers bid suspension/rejection)",
+        "performance_bond": "5% to 10% (10 calendar days local / 20 calendar days foreign per BTB PA Guide V3)",
+        "sme_gcc_takamul_preference": "10% strictly non-cumulative cap (locked at <= 1.10x lowest non-preferred bid)",
+        "vat_rate_pct": 10.0,
+        "vat_regulator": "National Bureau for Revenue (NBR); B2B VATIN reverse charge applies; import VAT compounds on CIF + customs + excise + incidental port/handling charges",
+        "customs_mfn_pct": 5.0,
+        "customs_fta_0pct": [
+          "GCC",
+          "GAFTA",
+          "US-Bahrain FTA"
+        ]
+      },
+      "privacy_law": {
+        "name": "Personal Data Protection Law No. 30 of 2018, Executive Order No. 42 of 2022 (Transfers) & Resolution No. 43 of 2022 (Breach Notification)",
+        "effective_date": "2019-08-01",
+        "verification_tier": "gazette_primary",
+        "regulator": "Personal Data Protection Authority (PDPA)",
+        "eu_adequacy": "Germany / EU sits on Order 42/2022 adequacy whitelist (83 jurisdictions)",
+        "breach_sla": "Resolution No. 43 of 2022: 72 hours to PDPA unless unlikely to affect data subjects' rights"
+      },
+      "common_misconceptions": [
+        "SME, GCC, and Takamul 10% preferences cannot be stacked to 20%.",
+        "Performance bond and reconsideration clocks are calendar days (10 local / 20 foreign), not working days."
+      ],
+      "primary_sources": [
+        "https://www.tenderboard.gov.bh/Legislation/Guide/MediaHandler/GenericHandler/Pdf/guide/PA_Guide_V3_English.pdf",
+        "https://www.pdp.gov.bh/assets/pdf/executive-decisions/eng/trans-order-countries-and-territories-with-adequate-protection-en.pdf",
+        "https://www.pdp.gov.bh/en/assets/pdf/regulations.pdf",
+        "https://www.pdp.gov.bh/assets/pdf/executive-decisions/eng/the_be_met_in_the_technical.pdf"
+      ],
+      "secondary_references": [
+        "https://legalaffairs.gov.bh/",
+        "https://www.priviq.com/global-privacy-law-guide/bahrain-pdpl/"
+      ]
+    },
+    "OM": {
+      "country": "Sultanate of Oman",
+      "currency": {
+        "code": "OMR",
+        "decimals": 3,
+        "fx_regime": "Pegged to USD (Central Bank of Oman)",
+        "usd_peg": 0.3845
+      },
+      "primary_portal": "Oman Esnad (etendering.tenderboard.gov.om) under PTLC + Asyad/SOE portals",
+      "primary_law": {
+        "name": "Tender Law Royal Decree No. 36/2008 as amended by RD 60/2013 & Projects, Tenders and Local Content Authority (PTLC) RD 57/2025 (Official Gazette Issue 1602, June 30, 2025)",
+        "base_law_year": 2008,
+        "latest_amendment_effective_date": "2025-06-30",
+        "verification_tier": "secondary_corroborated",
+        "key_rules": {
+          "internal_ministry_ceiling": {
+            "rule": "RD 60/2013 Article 15: OMR 3,000,000",
+            "verification_tier": "secondary_corroborated"
+          },
+          "contractor_grades": {
+            "rule": "Decision 104/2022 (5 grades: Excellent >=3M, First >=500k, Second >=200k, Third >=30k, Fourth; >=60 days CR validity)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "sme_threshold": {
+            "rule": "Circular 1/2025 (<= OMR 25,000 Riyada SME allocation) & Decision 62/2025 (Gazette 1586: SME booklet caps OMR 10-100)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "local_bid_bond_waiver": {
+            "rule": "Circular 1/2023 (extended 1/2024): domestic Omani bids <= OMR 3,000,000 exempt from 1% provisional bid bond",
+            "verification_tier": "secondary_corroborated"
+          },
+          "performance_bond": {
+            "rule": "Article 44: 5% within 10 working days local / 20 days foreign (verify ex-VAT vs incl-VAT contract base per ITB)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "payment_retention_reform": {
+            "rule": "MoF/PTLC Revised Standard Government Contracts (press-announced October 27, 2026; not an amendment to RD 36/2008): 0% contractor payment retention paired with schedule-delay sanctions (5% delay = mandatory remedial plan; 15% delay = future tender eligibility review)",
+            "effective_date": "2026-10-27",
+            "verification_tier": "secondary_corroborated"
+          },
+          "invoice_deduction": {
+            "rule": "Secretariat General of the Tender Board (now PTLC) Circular 13/2024 (issued Dec 6, 2024; eff. Jan 1, 2025): mandatory 1.2% deduction on contracts & purchases exceeding OMR 10,000 (exempting inter-governmental state-unit contracts), deducted from EVERY contractor invoice (excl. 5% OTA VAT) via dual payment vouchers (contractor + Qualification & Training Centre beneficiary #98160107), with mandatory explicit BoQ line disclosure and Clause 4 reference-price anti-inflation verification (prohibits artificial bid inflation)",
+            "effective_date": "2025-01-01",
+            "verification_tier": "secondary_corroborated"
+          },
+          "omanisation": {
+            "rule": "Circular 2/2025 mandatory Omanisation compliance",
+            "verification_tier": "secondary_corroborated"
+          },
+          "country_of_origin": {
+            "rule": "Article 31(e) mandatory BOQ Country-of-Origin column + OIA Mandatory List 4.0",
+            "verification_tier": "secondary_corroborated"
+          }
+        }
+      },
+      "tax_bonds": {
+        "vat_rate_pct": 5.0,
+        "vat_regulator": "Oman Tax Authority (OTA); B2B reverse charge applies",
+        "customs_mfn_pct": 5.0,
+        "e_invoicing_fawtara": {
+          "instrument": "OTA Decision No. 189/2026 (issued August 9, 2026; Peppol PINT-OM 5-corner, amending VAT Exec Regs Decision 53/2021 Arts. 143 & 143-bis to 143-bis 2)",
+          "verification_tier": "secondary_corroborated",
+          "timeline": "Superseded legacy 4-phase FAQ schedule: August 2026 voluntary Tier 1 pilot (grace ended Oct 31, 2026); mandatory April 1, 2027 (> OMR 5M Omani VAT registrants) & October 1, 2027 (all remaining Omani VAT registrants), binding B2B, B2C (24h reporting + QR), and supplier-side B2G issuance; foreign reverse-charge suppliers excluded"
+        }
+      },
+      "privacy_law": {
+        "name": "PDPL Royal Decree No. 6/2022 as amended by Royal Decree No. 68/2026 (eff. Sept 7, 2026, zero grace, extraterritorial), MD 34/2024 & MD 6/2025 (grace ended Feb 5, 2026)",
+        "effective_date": "2026-09-07",
+        "verification_tier": "secondary_corroborated",
+        "regulator": "MTCIT",
+        "penalties": "Tiered fines: up to OMR 10,000 processing violations; intermediate tiers up to OMR 100,000 (e.g., Art. 30); OMR 100,000 to OMR 500,000 unlawful cross-border transfer",
+        "key_obligations": "RD 6/2022 Art. 20 published DPO; RD 68/2026 Art. 2 extraterritorial scope, Art. 14 right to object to automated AI decisions & request human review, Art. 15 immediate erasure when purpose ends, Art. 22 unticked marketing opt-in; 45-day free DSR; 72h breach notice"
+      },
+      "common_misconceptions": [
+        "Internal ministry committee ceiling is OMR 3,000,000 under RD 60/2013 Art. 15, not OMR 1,000,000.",
+        "Circular 13/2024 was issued by Secretariat General of the Tender Board (now PTLC), not MoF, triggers on total contract value > OMR 10,000 (deducted from every invoice), and Clause 4 prohibits artificial bid inflation."
+      ],
+      "primary_sources": [
+        "https://tms.taxoman.gov.om/portal/documents/d/taxportal/monthly-faq-s-2-pdf",
+        "https://docs.peppol.eu/poac/om/"
+      ],
+      "secondary_references": [
+        "https://decree.om/2013/rd20130060/",
+        "https://decree.om/2022/tb20220104/",
+        "https://decree.om/2024/sgtb20249901/",
+        "https://qanoon.om/",
+        "https://www.taxilla.com/oman-decision-189-2026-e-invoicing-deadlines",
+        "https://zawat.online/en/blog/oman-pdpl-amendments-royal-decree-68-2026"
+      ]
+    },
+    "QA": {
+      "country": "State of Qatar",
+      "currency": {
+        "code": "QAR",
+        "decimals": 2,
+        "fx_regime": "Pegged to USD (Qatar Central Bank)",
+        "usd_peg": 3.64
+      },
+      "primary_portal": "Qatar MoF Monaqasat (monaqasat.mof.gov.qa), Ashghal (PWA), Kahramaa, QatarEnergy",
+      "primary_law": {
+        "name": "Law No. 24 of 2015 as amended by Decree-Law No. 18 of 2018 & Law No. 17 of 2024 (signed Sept 1, 2024; Official Gazette Issue 14, Oct 17, 2024)",
+        "base_law_year": 2015,
+        "latest_amendment_effective_date": "2024-10-17",
+        "verification_tier": "gazette_primary",
+        "key_rules": {
+          "award_publication": {
+            "rule": "2 working days",
+            "verification_tier": "gazette_primary"
+          },
+          "standstill_grievance": {
+            "rule": "Article 17-bis: 5 working days (Sunday-Thursday) from day following unified portal publication before Dispute Resolution Committee (Art. 35)",
+            "verification_tier": "gazette_primary"
+          },
+          "early_work_ban": {
+            "rule": "Article 24 (final paragraph): strict Early Work Ban (zero compensation for pre-signature work even if requested by the entity)",
+            "verification_tier": "gazette_primary"
+          },
+          "arithmetic_exclusion": {
+            "rule": ">5% arithmetic discrepancy causes exclusion",
+            "verification_tier": "secondary_corroborated"
+          },
+          "msme_bond_exemption": {
+            "rule": "MoF Decision No. 9 of 2026 (issued Mar 11, 2026; Official Gazette Issue 5, Mar 15, 2026, p. 99; eff. Mar 16, 2026; Art. 108 bis): raises MSME fee & guarantee exemption ceiling to QAR 5,000,000",
+            "effective_date": "2026-03-16",
+            "verification_tier": "gazette_primary"
+          },
+          "classification_fees": {
+            "rule": "MoF Decision No. 22 of 2025 (Official Gazette Issue 12, May 19, 2025, p. 9; verify exact annexed fee schedule PDF per category)",
+            "effective_date": "2025-05-19",
+            "verification_tier": "gazette_primary"
+          },
+          "icv_status": {
+            "rule": "Energy Sector (QatarEnergy/Tawteen) ICV + ICV+ 50% local factory boost active; government-wide MoF mandatory ICV rollout timing subject to official MoF circular confirmation",
+            "verification_tier": "secondary_corroborated"
+          },
+          "icv_formula_and_itb_tolerance": {
+            "rule": "Evaluated Price = Bid * (1 - W * ICV%). Commercial pre-ICV spread tolerances (e.g., 10% for <= QAR 200M or 5% for > QAR 200M) and ICV weight W are entity/ITB-configurable guardrails, not a universal statutory disqualification rule; verify each RFP's ITB.",
+            "verification_tier": "secondary_corroborated"
+          }
+        }
+      },
+      "tax_bonds": {
+        "vat_status": "VAT: Not Applicable (90-day advance statutory notice required before activation)",
+        "wht_non_resident_pct": 5.0,
+        "wht_law": "Law No. 24 of 2018 Article 9(2) (exact gross-up 1/0.95 = +5.263%, embedded in rates where gross-up clauses are barred); Cabinet Decision No. 4 of 2026 (Official Gazette Issue 5, March 15, 2026, pp. 95-97; eff. March 16, 2026; Arts. 22 bis - 22 bis 3) grants at-source DTT relief only when the Qatari contracting entity holds GTA Accredited Payer (المدين المعتمد) status",
+        "customs_mfn_pct": 5.0,
+        "bond_applicability_threshold_qar": 200000,
+        "bid_bond_max_pct": 5.0,
+        "bid_bond_validity_days": ">=120",
+        "performance_bond_min_pct": 10.0,
+        "performance_bond_note": "Cabinet Decision No. 16 of 2019 (Executive Regulations to Law No. 24 of 2015) Article 21: statutory minimum floor of NOT LESS THAN 10% of contract value (entity may specify higher)"
+      },
+      "privacy_law": {
+        "name": "Personal Data Privacy Protection Law No. 13 of 2016 (NCSA) & Cybercrime Law No. 14 of 2014",
+        "effective_date": "2017-05-01",
+        "verification_tier": "secondary_corroborated",
+        "marketing_ban": "Article 22 strict prior opt-in ban on unsolicited electronic direct marketing (zero B2B exemption); Article 23 penalties up to QAR 1,000,000 (Article 24 up to QAR 5,000,000)"
+      },
+      "common_misconceptions": [
+        "Do not describe Qatar VAT as '0% VAT'; Qatar has no enacted general VAT ('VAT: Not Applicable').",
+        "Qatar performance bond (Cabinet Decision No. 16 of 2019 Art. 21, Executive Regulations to Law No. 24 of 2015) is a minimum floor (>=10%), not a fixed 10% cap; Article 21 of Law No. 24 of 2015 itself governs contractor delay penalties.",
+        "Do not assume a single universal statutory pre-ICV price-spread disqualification cap across all Qatari entities; confirm per RFP ITB."
+      ],
+      "primary_sources": [
+        "https://almeezan.qa/legislations/law/2024/17/general",
+        "https://officialgazette.gov.qa/legislations/968b6bc0-62a5-4c3c-9973-97d87bb88fb8",
+        "https://officialgazette.gov.qa/legislations/74509f8f-2154-4e2a-8033-3b85d80d66ff",
+        "https://officialgazette.gov.qa/legislations/f6bfa17b-9d1d-47fc-97b3-873859357599",
+        "https://officialgazette.gov.qa/legislations/cd8a891f-7c39-49ce-b2f3-885587b1893d",
+        "https://www.almeezan.qa/PrintArticle_section.aspx?LawTreeSectionID=18916&language=ar&lawId=8102"
+      ],
+      "secondary_references": [
+        "https://hamad.qa/EN/Quick%20Links/HMC%20Vendors/Documents/Terms-and-Conditions.pdf",
+        "https://www.bdo.com.qa/en-gb/insights/qatar-introduces-direct-application-mechanism-for-double-taxation-treaties",
+        "https://www.pinsentmasons.com/out-law/analysis/amendments-to-qatars-public-tender-law-and-regulation"
+      ]
+    },
+    "KW": {
+      "country": "State of Kuwait",
+      "currency": {
+        "code": "KWD",
+        "decimals": 3,
+        "fx_regime": "Undisclosed weighted currency basket (Central Bank of Kuwait, since May 2007)",
+        "usd_peg": null,
+        "reference_usd_rate": 0.3095,
+        "reference_rate_as_of": "2026-12-18"
+      },
+      "primary_portal": "Kuwait CAPT (capt.gov.kw), KAPP, MPW, DGCA, MEW, MOE BidsGate & Kuwait Al-Youm Official Gazette",
+      "primary_law": {
+        "name": "Public Tenders Law No. 49 of 2016 as amended by Decree-Law No. 94 of 2026 (Kuwait Al-Youm Issue 1810, pp. A2-A5, Sept 27, 2026; Art. 5 entry into force Dec 27, 2026; repeals Art. 7)",
+        "base_law_year": 2016,
+        "latest_amendment_effective_date": "2026-12-27",
+        "verification_tier": "secondary_corroborated",
+        "key_rules": {
+          "ministry_direct_ceiling": {
+            "rule": "Article 19(1): raised from KWD 75,000 to KWD 1,000,000 (anti-splitting + semi-annual MoF reporting; companion Dec 1, 2026 SAB prior-audit draft pending gazette)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "oil_sector_ceiling": {
+            "rule": "Article 2/III(3): KPC CAPT threshold raised from KWD 5,000,000 to KWD 20,000,000; core petroleum operations exempt at any value",
+            "verification_tier": "secondary_corroborated"
+          },
+          "local_agent_ban": {
+            "rule": "Article 31: expressly bans local agents & commission agents nationwide; foreign firms bid directly (exempt from Commercial Law Art. 23)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "design_build_and_grievances": {
+            "rule": "Article 39 mandates design/build separation; Article 78 sets 7-working-day grievance window & 30-day ruling before 5-member Council of Ministers Grievance Committee",
+            "verification_tier": "secondary_corroborated"
+          },
+          "sme_preference_and_transition": {
+            "rule": "Article 62 delegates local-product priority to Council of Ministers; Article 62-bis cuts SME preference from 20% to 10% non-cumulative & repeals booklet fee exemption; upon entry into force on December 27, 2026 (Art. 5), Article 3(3) applies Articles 62 and 62-bis transitionally to tenders announced prior to December 27, 2026",
+            "verification_tier": "secondary_corroborated"
+          },
+          "local_content_subcontracting": {
+            "rule": "Article 87: >=30% of required products listed in the PAI Industrial Directory (NOT total contract value incl. labor) + >=30% local subcontracting by foreign contractors to CAPT-classified firms (with '10% منها' SME allocation: 3% of total contract per Wefaq Law reading vs 10% of total if read inclusively - verify per ITB)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "pam_clearances": {
+            "rule": "2 mandatory PAM certificates (Kuwaitisation Percentage + Art. 10 No-Suspension)",
+            "verification_tier": "secondary_corroborated"
+          },
+          "submission_cutoffs": {
+            "rule": "CAPT 1:00 PM cutoff (physical hard copy + non-rewritable CD-R) vs. Direct MEW 12:00 Noon",
+            "verification_tier": "secondary_corroborated"
+          }
+        }
+      },
+      "tax_bonds": {
+        "vat_status": "VAT: Not Applicable (3-decimal KWD Fils precision)",
+        "customs_mfn_pct": 5.0,
+        "foreign_cit_pct": 15.0,
+        "retention_and_dmtt": {
+          "instrument": "Decree-Law No. 157/2024 (15% Pillar Two DMTT for >= EUR 750M MNEs) & MoF FY 2026/2027 Budget Executive Regulations (issued March 29, 2026 for FY beginning April 1, 2026; KPMG notes effective application expected from issuance)",
+          "effective_date": "2026-03-29",
+          "verification_tier": "secondary_corroborated",
+          "corroborating_url": "https://assets.kpmg.com/content/dam/kpmgsites/kw/pdf/insights/2026/04/kuwait-tax-alert-april-2026.pdf.coredownload.inline.pdf",
+          "source_access_note": "Direct MoF Kuwait PDF (mof.gov.kw/MofBudget/PDF/T2027_2026.pdf) timed out from both non-MENA cloud IPs and Amman residential ISP (geo-restricted or intermittent outside Kuwait as of 2026-12-19); retained at secondary_corroborated via live KPMG Kuwait April 2026 Tax Alert PDF.",
+          "exempt_from_5pct_retention": "BOTH (1) registered DMTT MNEs (Decree-Law 157/2024) AND (2) entities subject to National Labour Support Tax (NLST, Law No. 19 of 2000) presenting a valid tax card",
+          "subject_to_5pct_retention": "All other contractors/suppliers remain subject to refundable 5% working-capital payment retention (NOT a final tax; released upon MoF Tax Clearance Certificate; unclaimed balances forfeit after 5 years); government entities are barred from servicing Kuwaiti shareholding companies lacking a valid TCC",
+          "tax_gross_up_ban": "Contractual tax gross-up and tax-exemption clauses in Kuwaiti government contracts are strictly prohibited and legally invalid"
+        },
+        "initial_guarantee": "1% to 5% (90 days validity)",
+        "final_guarantee": "Article 65: 10% within 30 days of signing"
+      },
+      "privacy_law": {
+        "name": "Electronic Transactions Law No. 20/2014, Cybercrime Law No. 63/2015 & CITRA DPPR Resolution No. 26/2024 (mandatory for CITRA-licensed telecom/cloud/ICT providers; voluntary alignment for non-CITRA-licensed SaaS entities)",
+        "verification_tier": "secondary_corroborated"
+      },
+      "common_misconceptions": [
+        "Kuwait abandoned its USD peg in May 2007; KWD is pegged to an undisclosed CBK currency basket.",
+        "Decree-Law 94/2026 takes effect on December 27, 2026 (Article 5); Article 3(3) applies Articles 62 and 62-bis transitionally on Dec 27, not on Sept 27.",
+        "BOTH DMTT-registered MNEs AND NLST-registered entities (Law No. 19/2000) with valid tax cards are exempt from the 5% payment retention.",
+        "5% payment retention is a refundable working-capital holdback, NOT a final tax; contractual tax gross-up clauses are legally invalid."
+      ],
+      "primary_sources": [
+        "https://www.mof.gov.kw/MofBudget/PDF/T2027_2026.pdf"
+      ],
+      "secondary_references": [
+        "https://kuwaitalyawm.media.gov.kw/",
+        "https://assets.kpmg.com/content/dam/kpmgsites/kw/pdf/insights/2026/04/kuwait-tax-alert-april-2026.pdf.coredownload.inline.pdf",
+        "https://www.wefaqlaw.com/blog/update-what-kuwaits-amended-public-tenders-law-means-for-contractors-and-suppliers",
+        "https://lawkw.org/en/articles/kuwait-public-tenders-law-amendment-94-2026/"
+      ]
+    }
+  }
+}
