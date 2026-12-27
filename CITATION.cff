@@ -2,12 +2,12 @@ cff-version: 1.2.0
 type: dataset
 message: "If you use this dataset in research, legal tech, or procurement workflows, please cite it as below."
 title: "MENA Public Procurement Statutory Dataset (Jordan, Bahrain, Oman, Qatar, Kuwait - 2026)"
-version: "1.0.0"
-date-released: "2026-12-19"
+version: "1.1.0"
+date-released: "2026-12-27"
 license: "CC-BY-4.0"
 url: "https://munaqasatai.com"
 repository-code: "https://github.com/munaqasatai/mena-procurement-statutes"
-abstract: "Machine-readable CC BY 4.0 statutory reference dataset covering public procurement laws, sector-specific contractor classification ceilings, bid and performance bonds, VAT/GST/WHT/customs rules, e-invoicing mandates, and data privacy obligations across Jordan (JO), Bahrain (BH), Oman (OM), Qatar (QA), and Kuwait (KW) as of December 19, 2026."
+abstract: "Machine-readable CC BY 4.0 statutory reference dataset covering public procurement laws, sector-specific contractor classification ceilings, bid and performance bonds, VAT/GST/WHT/customs rules, e-invoicing mandates, and data privacy obligations across Jordan (JO), Bahrain (BH), Oman (OM), Qatar (QA), and Kuwait (KW) as of December 27, 2026 (including Kuwait Decree-Law No. 94 of 2026 entry into force and 67+ verified public portal coverage)."
 authors:
   - family-names: "AlDabbas"
     given-names: "Amro"

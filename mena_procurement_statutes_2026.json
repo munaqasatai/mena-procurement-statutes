@@ -1,14 +1,14 @@
 {
-  "schema_version": "1.0.0",
-  "release_tag": "v1.0.0",
-  "as_of_date": "2026-12-19",
-  "last_verified_utc": "2026-12-19T15:45:00Z",
+  "schema_version": "1.1.0",
+  "release_tag": "v1.1.0",
+  "as_of_date": "2026-12-27",
+  "last_verified_utc": "2026-12-27T02:30:00Z",
   "publisher": "MunaqasatAI (Amman, Jordan)",
   "url": "https://munaqasatai.com",
   "license": "CC-BY-4.0",
   "disclaimer": "Informational public procurement compliance reference compiled for independent verification against Official Gazettes. Not legal, tax, or customs brokerage advice.",
   "no_warranty": "Provided 'AS IS' without warranty of any kind, express or implied, consistent with CC BY 4.0 Section 5. Users must verify all statutory thresholds, deadlines, and tax treatments against the operative Official Gazette text and the specific tender's Instructions to Bidders (ITB).",
-  "point_in_time_warning": "Snapshot as of 2026-12-19. Kuwait Decree-Law No. 94 of 2026 enters into force on 2026-12-27 (post-snapshot); Bahrain Decree No. 37/2002 Executive Regulations remain pending amendment for Law No. 30 of 2026; Kuwait's Dec 1, 2026 State Audit Bureau prior-audit draft remains pending gazette publication.",
+  "point_in_time_warning": "Snapshot as of 2026-12-27. Kuwait Decree-Law No. 94 of 2026 entered into force today (2026-12-27, Article 5), with Article 3(3) applying Articles 62 and 62-bis transitionally to tenders announced prior to commencement; Bahrain Decree No. 37/2002 Executive Regulations remain pending amendment for Law No. 30 of 2026; Kuwait's Dec 1, 2026 State Audit Bureau prior-audit draft remains pending gazette publication.",
   "jurisdictions": {
     "JO": {
       "country": "Hashemite Kingdom of Jordan",
@@ -18,7 +18,7 @@
         "fx_regime": "Pegged to USD (Central Bank of Jordan)",
         "usd_peg": 0.709
       },
-      "primary_portal": "JONEPS (joneps.gov.jo) + 34 independent government, municipal, utility, mining & university portals",
+      "primary_portal": "JONEPS (joneps.gov.jo) + 32+ verified public government, municipal, utility, mining, aviation, port, university & donor portals (34 Entity Desks)",
       "primary_law": {
         "name": "Government Procurement By-Law No. 8 of 2022 (as amended by By-Law No. 15 of 2022, Official Gazette Issue 5774, p. 1763, March 1, 2022)",
         "base_law_year": 2022,
@@ -26,7 +26,7 @@
         "verification_tier": "secondary_corroborated",
         "key_rules": {
           "clarifications": {
-            "rule": "Article 7(B)-(C) (pre-bid clarifications)",
+            "rule": "Article 7(B)-(C) (pre-bid clarifications & brand neutrality)",
             "verification_tier": "secondary_corroborated"
           },
           "bid_bond": {
@@ -42,7 +42,7 @@
             "verification_tier": "secondary_corroborated"
           },
           "two_envelope_price_leak": {
-            "rule": "SBD 30.1.9 (strict technical/financial envelope separation; any pricing figure in technical files causes automatic disqualification)",
+            "rule": "2022 Government Procurement Instructions Article 6 & SBD 30.1.9 (strict technical/financial envelope separation; any pricing figure in technical files causes automatic disqualification)",
             "verification_tier": "secondary_corroborated"
           },
           "objection_standstill": {
@@ -103,7 +103,8 @@
       },
       "tax_bonds": {
         "gst_rate_pct": 16.0,
-        "gst_formula": "Compounds on (CIF + Customs Duty + Special Tax + applicable statutory fees; verify Code 301 inclusion per live ASYCUDA World Bayan)",
+        "aseza_gst_rate_pct": 7.0,
+        "gst_formula": "16% standard GST (7% ASEZA special zone rate); compounds on (CIF + Customs Duty + Special Tax + applicable statutory fees; verify Code 301 inclusion per live ASYCUDA World Bayan)",
         "code_301_service_allowance": {
           "rule": "0.2% of CIF (floor 50 JOD, cap 500 JOD); remains applicable on commercial declarations unless separately exempted",
           "verification_tier": "gazette_primary"
@@ -182,7 +183,7 @@
         "fx_regime": "Pegged to USD (Central Bank of Bahrain)",
         "usd_peg": 0.376
       },
-      "primary_portal": "Bahrain Tender Board (tenderboard.gov.bh), eTendering & EWA",
+      "primary_portal": "Bahrain Tender Board (tenderboard.gov.bh), BTB eTendering, EWA & TRA Bahrain (4 verified public portals, 15 Entity Desks)",
       "primary_law": {
         "name": "Legislative Decree-Law No. 36 of 2002 as amended by Law No. 30 of 2026 (Official Gazette Issue 3889, June 18, 2026; Decree No. 37/2002 Executive Regulations pending amendment)",
         "base_law_year": 2002,
@@ -251,7 +252,7 @@
         "fx_regime": "Pegged to USD (Central Bank of Oman)",
         "usd_peg": 0.3845
       },
-      "primary_portal": "Oman Esnad (etendering.tenderboard.gov.om) under PTLC + Asyad/SOE portals",
+      "primary_portal": "Oman Esnad (etendering.tenderboard.gov.om) under PTLC, OIA Furas, Asyad Group, SQU, ROP, Nama Water Services, be'ah BIDMATE, OMRAN Group, Muscat Municipality Quotations & SOHAR Port (10 verified public portals, 19 Entity Desks)",
       "primary_law": {
         "name": "Tender Law Royal Decree No. 36/2008 as amended by RD 60/2013 & Projects, Tenders and Local Content Authority (PTLC) RD 57/2025 (Official Gazette Issue 1602, June 30, 2025)",
         "base_law_year": 2008,
@@ -341,7 +342,7 @@
         "fx_regime": "Pegged to USD (Qatar Central Bank)",
         "usd_peg": 3.64
       },
-      "primary_portal": "Qatar MoF Monaqasat (monaqasat.mof.gov.qa), Ashghal (PWA), Kahramaa, QatarEnergy",
+      "primary_portal": "Qatar MoF Monaqasat (monaqasat.mof.gov.qa), Ashghal (PWA), QatarEnergy, Kahramaa, WOQOD, PHCC, QAFCO, QAPCO & Lusail City (9 verified public portals, 16 Entity Desks)",
       "primary_law": {
         "name": "Law No. 24 of 2015 as amended by Decree-Law No. 18 of 2018 & Law No. 17 of 2024 (signed Sept 1, 2024; Official Gazette Issue 14, Oct 17, 2024)",
         "base_law_year": 2015,
@@ -375,7 +376,7 @@
             "verification_tier": "gazette_primary"
           },
           "icv_status": {
-            "rule": "Energy Sector (QatarEnergy/Tawteen) ICV + ICV+ 50% local factory boost active; government-wide MoF mandatory ICV rollout timing subject to official MoF circular confirmation",
+            "rule": "Energy Sector (QatarEnergy/Tawteen) ICV + ICV+ 50% local factory boost active now; government-wide MoF mandatory ICV rollout postponed to early 2027 pending official MoF circular confirmation",
             "verification_tier": "secondary_corroborated"
           },
           "icv_formula_and_itb_tolerance": {
@@ -431,9 +432,9 @@
         "reference_usd_rate": 0.3095,
         "reference_rate_as_of": "2026-12-18"
       },
-      "primary_portal": "Kuwait CAPT (capt.gov.kw), KAPP, MPW, DGCA, MEW, MOE BidsGate & Kuwait Al-Youm Official Gazette",
+      "primary_portal": "Kuwait CAPT (capt.gov.kw), Kuwait Al-Youm Official Gazette, PAHW, MEW, MoI Kuwait, KISR, PAS/PAYS, Kuwait Municipality (Baladia), MPW, KAPP, MoE BidsGate & DGCA (12 verified public portals, 16 Entity Desks)",
       "primary_law": {
-        "name": "Public Tenders Law No. 49 of 2016 as amended by Decree-Law No. 94 of 2026 (Kuwait Al-Youm Issue 1810, pp. A2-A5, Sept 27, 2026; Art. 5 entry into force Dec 27, 2026; repeals Art. 7)",
+        "name": "Public Tenders Law No. 49 of 2016 as amended by Decree-Law No. 94 of 2026 (Kuwait Al-Youm Issue 1810, pp. A2-A5, Sept 27, 2026; Art. 5 in force Dec 27, 2026; repeals Art. 7)",
         "base_law_year": 2016,
         "latest_amendment_effective_date": "2026-12-27",
         "verification_tier": "secondary_corroborated",
@@ -455,7 +456,7 @@
             "verification_tier": "secondary_corroborated"
           },
           "sme_preference_and_transition": {
-            "rule": "Article 62 delegates local-product priority to Council of Ministers; Article 62-bis cuts SME preference from 20% to 10% non-cumulative & repeals booklet fee exemption; upon entry into force on December 27, 2026 (Art. 5), Article 3(3) applies Articles 62 and 62-bis transitionally to tenders announced prior to December 27, 2026",
+            "rule": "Article 62 delegates local-product priority to Council of Ministers; Article 62-bis cuts SME preference from 20% to 10% non-cumulative & repeals booklet fee exemption; effective December 27, 2026 (Art. 5), Article 3(3) applies Articles 62 and 62-bis transitionally even to tenders announced prior to December 27, 2026",
             "verification_tier": "secondary_corroborated"
           },
           "local_content_subcontracting": {
@@ -495,7 +496,7 @@
       },
       "common_misconceptions": [
         "Kuwait abandoned its USD peg in May 2007; KWD is pegged to an undisclosed CBK currency basket.",
-        "Decree-Law 94/2026 takes effect on December 27, 2026 (Article 5); Article 3(3) applies Articles 62 and 62-bis transitionally on Dec 27, not on Sept 27.",
+        "Decree-Law 94/2026 entered into force on December 27, 2026 (Article 5); Article 3(3) applies Articles 62 and 62-bis transitionally on Dec 27 (including to tenders announced earlier), not on Sept 27.",
         "BOTH DMTT-registered MNEs AND NLST-registered entities (Law No. 19/2000) with valid tax cards are exempt from the 5% payment retention.",
         "5% payment retention is a refundable working-capital holdback, NOT a final tax; contractual tax gross-up clauses are legally invalid."
       ],
